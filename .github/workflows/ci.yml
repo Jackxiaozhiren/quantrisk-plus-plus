@@ -422,7 +422,7 @@ jobs:
           uv run python -m quantrisk.interface.drift
           --lock build/site.lock --check --out "${RUNNER_TEMP}/site-publish"
       - name: Upload the verified site
-        uses: actions/upload-pages-artifact@v4
+        uses: actions/upload-pages-artifact@v5
         with:
           path: ${{ runner.temp }}/site-publish
       - name: Deploy to GitHub Pages
